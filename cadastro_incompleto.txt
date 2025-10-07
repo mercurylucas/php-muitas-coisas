@@ -1,0 +1,28 @@
+<?php
+require("dao.php");
+try{
+    $ret = conectar(host: 'localhost', user: 'root', senha: '', bd: 'backend');
+
+    $rgm = $_POST['rgm'];
+    $nome = $_POST['nome'];
+    $telefone = $_POST['telefone']
+    $sexo = $_POST['sexo'];
+
+    $sql = "select * from alunos where rgm=$rgm";
+    $consulta = mysql_query($ret, $)
+    $retorno = mysql_num_rows(result: $consulta);
+
+    if($retorno > 0){
+        echo "esse aluno ja existe";
+    }
+    else{
+        $sql = "INSERT into alunos(rgm, nome, telefone, sexo) values ('$rgm', '$nome', '$telefone', '$sexo')";
+        $consulta = mysqli_query(mysql: $ret, query: $sql);
+        if($consulta){
+            echo "cadastro realizado com sucesso";
+            else{
+                echo "problema ao realizar o cadastro";
+            } catch (Exception $e)
+        }
+    }
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="formulario.php" method="post">
+        <h3>preencha seu formulario</h3><br>
+        <label> digite seu rgm: </label>
+        <input type="text" name="rgm" required placeholder="digite seu rgm"><br><br>
+        <label>digite seu nome: </label>
+        <input type="text" name="nome" required placeholder="digite seu nome"><br><br>
+        <label>digite seu telefone: </label>
+        <input type="text" name="telefone" required placeholder="digite seu telefone"><br><br>
+        <label>selecione seu sexo</label>
+        <select required>
+            <option></option>
+                <option name="feminino">feminino</option>
+                <option name="masculino">masculino</option>
+        </select><br><br>
+        <input type="submit">
+    </form>
+</body>
+</html>

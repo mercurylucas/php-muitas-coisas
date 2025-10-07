@@ -1,0 +1,13 @@
+<?php
+0 references
+function conectar($host, $user, $senha, $bd): bool|resource{
+    $con = mysqli_connect(server: $host, username: $user, password: $senha, new_limk: $bd);
+    if(mysql_connect_error()){
+        echo "falha ao conectar ao MySql: " .mysqli_connectc-error(),
+        exit();
+    }
+    return $con;
+}
+
+
+?>
